@@ -1,4 +1,4 @@
-# VideoCropper
+# autel-nano-portrait
 
 Watches an input folder for drone footage and automatically crops it from landscape to portrait (9:16), optimized for Instagram Stories and Reels.
 
